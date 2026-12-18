@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Raghav Tiwari — software engineering, backend systems, full-stack development and applied AI"/>
+<img src="./banner.svg" width="100%" alt="Raghav Tiwari — software engineering, backend systems, full-stack development and applied AI"/>
 
 <br/>
 
