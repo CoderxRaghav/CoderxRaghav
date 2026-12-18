@@ -138,7 +138,7 @@ Other work: [AxisStudy AI](https://github.com/CoderxRaghav/Qurio) · [ApplyWise]
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CoderxRaghav&theme=github_dark" alt="Repository languages"/>
 </a>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=CoderxRaghav&bg_color=0d1117&color=86efac&line=10b981&point=ecfdf5&area=true&area_color=064e3b&hide_border=true" alt="GitHub contribution activity graph"/>
+
 
 </div>
 
